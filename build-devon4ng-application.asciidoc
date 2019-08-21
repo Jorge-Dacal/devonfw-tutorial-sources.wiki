@@ -1613,4 +1613,4 @@ That is all regarding how to build your own devon4ng application example, now is
 
 '''
 
-*Next chapter*: link:angular-deployment[ Deploy your devon4ng app]
+*Next chapter*: link:angular-deployment[Deploy your devon4ng app]
